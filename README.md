@@ -1,4 +1,4 @@
-# [Project Name]
+# FreshFlow 
 
 > One-line tagline that captures what this project does and why it's interesting.
 > *Example: "An end-to-end PySpark + DBT pipeline that processes 3M+ grocery transactions into analytics-ready models using a medallion architecture."*
