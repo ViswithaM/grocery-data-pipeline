@@ -308,13 +308,13 @@ make test-quality
 
 ## 👤 About Me
 
-**[Your Name]** — Senior Data Engineer
+**Viswitha M** — Senior Data Engineer
 
-- 📧 [your.email@example.com](mailto:your.email@example.com)
-- 💼 [LinkedIn](https://linkedin.com/in/your-profile)
-- 🐙 [GitHub](https://github.com/your-username)
+- 📧 [your.email@example.com](mviswithawork@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/viswitha-m-557443405/)
+- 🐙 [GitHub](https://github.com/ViswithaM)
 
-*I build reliable data platforms for messy real-world problems. Currently exploring [whatever you're exploring — streaming, data contracts, ML platforms, etc.].*
+*I build reliable data platforms for messy real-world problems.*
 
 ---
 
