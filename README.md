@@ -1,7 +1,6 @@
-# FreshFlow 
+# FreshFlow — Grocery Data Platform
 
-> One-line tagline that captures what this project does and why it's interesting.
-> *Example: "An end-to-end PySpark + DBT pipeline that processes 3M+ grocery transactions into analytics-ready models using a medallion architecture."*
+> An end-to-end PySpark + DBT data pipeline that processes grocery transactions into analytics-ready models using a medallion architecture.
 
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.11-blue)
